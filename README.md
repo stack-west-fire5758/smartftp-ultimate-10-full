@@ -62,3 +62,4 @@ Set up one favorite per server with the protocol and default local folder saved 
 SmartFTP and SmartFTP Ultimate are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Version behavior may differ, so confirm details against the official documentation.
 
 <!-- m:61f022c5e9 -->
+
